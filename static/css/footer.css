@@ -1,0 +1,10 @@
+/* ---------- Footer ---------- */
+.foot{border-top:1px solid var(--line);background:var(--bg-2);padding:64px 0 32px;margin-top:auto}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot h4{font:500 1.125rem/1.2 var(--serif);color:var(--accent-2);margin:0 0 16px}
+.foot p,.foot address{margin:0;color:var(--text-2);font-style:normal;font-size:.9375rem;line-height:1.8}
+.foot .brand{margin-bottom:16px}
+.foot-line{display:flex;align-items:center;gap:10px}
+.foot-line .ico{width:16px;height:16px;color:var(--text-3)}
+
+@keyframes spin{to{transform:rotate(360deg)}}

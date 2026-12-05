@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A2A2E">
+<title>Red Sea · Réserver une table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<!-- Styles : un fichier par partie du site, dans cet ordre -->
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/views.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/carton.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/booking.css">
+<link rel="stylesheet" href="css/auth.css">
+<link rel="stylesheet" href="css/my-reservations.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/dialog.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/background.css">
+</head>
+<body>
+<canvas id="bg-food" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<!-- Chaque data-include est remplacé par le fichier HTML indiqué (voir js/loader.js) -->
+<div data-include="components/header.html"></div>
+
+<main id="main" tabindex="-1">
+  <!-- Accueil + réservation -->
+  <div data-view="reserver" class="view" hidden>
+    <div data-include="components/hero.html"></div>
+    <div data-include="components/about.html"></div>
+    <div data-include="components/menu.html"></div>
+    <div data-include="components/booking.html"></div>
+  </div>
+
+  <!-- Pages -->
+  <div data-include="components/login.html"></div>
+  <div data-include="components/my-reservations.html"></div>
+  <div data-include="components/admin.html"></div>
+</main>
+
+<div data-include="components/dialogs.html"></div>
+<div data-include="components/footer.html"></div>
+
+<script>
+  /* Message d'aide, affiché même si des fichiers du site manquent (il ne dépend d'aucun autre fichier). */
+  window.SITE_HELP = "Le dossier <b>static</b> doit contenir : <b>index.html</b>, <b>components/</b>, <b>css/</b> et <b>js/</b>. " +
+    "Ouvrez ensuite <b>http://127.0.0.1:8000/app/</b> avec le serveur lancé (Ctrl + F5 pour recharger).";
+  window.siteProblem = function (title, detail) {
+    if (document.getElementById("site-problem")) return;
+    document.body.insertAdjacentHTML("afterbegin",
+      '<div id="site-problem" style="position:fixed;top:0;left:0;right:0;z-index:99999;padding:20px 24px;' +
+      'background:#2a0a10;color:#fff;font:18px/1.5 system-ui,sans-serif;border-bottom:3px solid #ff8d9b">' +
+      "<b>" + title + "</b><br>" + detail + "</div>");
+  };
+</script>
+<script src="js/loader.js" onerror="siteProblem('Le site ne peut pas démarrer', 'fichier introuvable : <b>js/loader.js</b><br><br>' + SITE_HELP)"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+/* ---------- Views ---------- */
+main{flex:1}
+.view{animation:view-in var(--d3) var(--ease) both}
+.view-page{padding:136px 0 96px}
+@keyframes view-in{from{opacity:0}to{opacity:1}}

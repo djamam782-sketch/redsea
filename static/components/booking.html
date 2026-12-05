@@ -1,0 +1,54 @@
+<section class="section alt" id="reserver" aria-labelledby="book-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Réservation</span>
+      <h2 id="book-title">Choisissez votre table</h2>
+      <p class="lede">Indiquez la date, le nombre de convives et l'heure. La salle se met à jour, il ne reste qu'à choisir votre place.</p>
+    </div>
+
+    <div class="book">
+      <div class="book-side">
+        <form id="search-form" class="panel form" novalidate>
+          <div class="field">
+            <label class="field-label" for="f-date"><i data-icon="calendar"></i>Date</label>
+            <input class="input num" id="f-date" type="date" name="date" required>
+          </div>
+          <div class="field">
+            <span class="field-label" id="party-label"><i data-icon="users"></i>Convives</span>
+            <div class="stepper" role="group" aria-labelledby="party-label">
+              <button type="button" data-step="-1" aria-label="Un convive de moins"><i data-icon="minus"></i></button>
+              <output class="num" id="party-out" aria-live="polite">2</output>
+              <button type="button" data-step="1" aria-label="Un convive de plus"><i data-icon="plus"></i></button>
+            </div>
+            <input type="hidden" name="party" value="2">
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-vip">Type de table</label>
+            <select class="input" id="f-vip" name="vip"><option value="any">Toutes les tables</option><option value="vip">Tables VIP</option><option value="normal">Tables standard</option></select>
+          </div>
+          <fieldset class="slots field">
+            <legend class="field-label"><i data-icon="clock"></i>Heure</legend>
+            <div id="slots"></div>
+          </fieldset>
+        </form>
+
+        <div id="selection" class="selection" aria-live="polite"></div>
+      </div>
+
+      <div class="room">
+        <div class="room-head">
+          <h3>La salle</h3>
+          <ul class="legend" aria-label="Légende">
+            <li><span class="sw"></span>Libre</li>
+            <li><span class="sw picked"></span>Votre table</li>
+            <li><span class="sw reserved"></span>Réservée</li>
+            <li><span class="sw small"></span>Trop petite</li>
+            <li><span class="sw oos"></span>Hors service</li>
+          </ul>
+        </div>
+        <p id="plan-status" class="room-status" aria-live="polite"></p>
+        <div id="floor" class="floor" role="group" aria-label="Plan de la salle"></div>
+      </div>
+    </div>
+  </div>
+</section>

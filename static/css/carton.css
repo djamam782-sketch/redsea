@@ -1,0 +1,25 @@
+/* ---------- Carton (réservation) ---------- */
+.carton{
+  position:relative;background:var(--ivory);color:var(--ivory-ink);border-radius:10px;
+  padding:24px 24px 0;--notch:var(--surface);
+}
+.carton-label{display:flex;align-items:center;justify-content:space-between;font-size:.8125rem;color:var(--ivory-muted)}
+.carton h3{font-size:2.5rem;line-height:1;margin-top:8px}
+.carton .filet{color:#B8623A;margin-top:14px}
+.carton .filet::before,.carton .filet::after{background:rgba(184,98,58,.45)}
+.carton .filet i{border-color:#B8623A}
+.carton dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.carton dt{color:var(--ivory-muted)}
+.carton dd{margin:0;text-align:right}
+.carton-stub{
+  position:relative;margin:20px -24px 0;padding:14px 24px 16px;
+  border-top:1px dashed rgba(15,42,45,.24);font-size:.8125rem;color:var(--ivory-muted);
+  display:flex;justify-content:space-between;gap:12px;
+}
+.carton-stub::before,.carton-stub::after{
+  content:"";position:absolute;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--notch);
+}
+.carton-stub::before{left:-9px}
+.carton-stub::after{right:-9px}
+.stamp{display:inline-flex;align-items:center;gap:6px;color:var(--ok-ink);font-weight:500}
+.stamp .ico{width:16px;height:16px}

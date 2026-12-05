@@ -1,0 +1,35 @@
+/* ---------- Mes réservations ---------- */
+.page-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px}
+.page-head .lede{margin-top:16px}
+.group-title{font:500 1.375rem/1.2 var(--serif);color:var(--text-2);margin:48px 0 16px;display:flex;align-items:baseline;gap:12px}
+.group-title .count{font-family:var(--sans);font-size:.875rem;color:var(--text-3)}
+.res-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.res{
+  display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:24px;align-items:center;
+  padding:20px 24px 20px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
+  transition:border-color var(--d1) var(--ease),opacity var(--d2) var(--ease),transform var(--d2) var(--ease);
+  animation:enter 560ms var(--ease) both;animation-delay:calc(var(--i,0) * 50ms);
+}
+.res:hover{border-color:var(--line-2)}
+.res.is-past{opacity:.6}
+.res.is-leaving{opacity:0;transform:translateX(12px)}
+.date-block{display:grid;place-items:center;gap:2px;height:88px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.date-block .d{font:500 2.25rem/1 var(--serif);color:var(--accent-2);font-variant-numeric:lining-nums}
+.date-block .m{font-size:.8125rem;color:var(--text-3)}
+.res-main h3{font-size:1.5rem}
+.res-meta{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:6px;color:var(--text-2);font-size:.9375rem}
+.res-meta span{display:inline-flex;align-items:center;gap:6px}
+.res-meta .ico{width:16px;height:16px;color:var(--text-3)}
+.res-side{display:flex;align-items:center;gap:16px;justify-content:flex-end;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;color:var(--text-2);white-space:nowrap}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--text-3)}
+.status.confirmed::before{background:var(--ok)}
+.status.cancelled{color:var(--text-3)}
+.status.cancelled::before{background:transparent;border:1px solid var(--text-3)}
+.status.suspended::before{background:var(--danger)}
+.empty{
+  text-align:center;padding:64px 24px;border:1px dashed var(--line-2);border-radius:var(--r-panel);color:var(--text-2);
+}
+.empty h3{margin-bottom:8px}
+.empty p{margin:0 auto 24px;max-width:40ch;color:var(--text-3)}
+.loading-line{color:var(--text-3);padding:24px 0}

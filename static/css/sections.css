@@ -1,0 +1,30 @@
+/* ---------- Sections ---------- */
+.section{padding:clamp(80px,11vw,144px) 0;position:relative}
+.section.alt{background:rgba(12,49,54,.80);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:640px;margin-bottom:56px}
+.section-head .lede{margin-top:20px}
+.section-head.center{text-align:center;margin-left:auto;margin-right:auto}
+.section-head.center .lede{margin-left:auto;margin-right:auto}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 800ms var(--ease),transform 800ms var(--ease);transition-delay:calc(var(--rd,0) * 80ms)}
+.reveal.in{opacity:1;transform:none}
+
+/* La maison */
+.maison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.maison p{color:var(--text-2);margin:0 0 20px;max-width:52ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.facts li{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line)}
+.facts li:last-child{border-bottom:1px solid var(--line)}
+.facts strong{font:500 2rem/1 var(--serif);color:var(--accent-2);font-variant-numeric:lining-nums}
+.facts span{color:var(--text-2)}
+
+/* La carte */
+.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,48px)}
+.menu-col h3{font-size:1.625rem;margin-bottom:24px;color:var(--accent-2)}
+.dish{padding:16px 0;border-top:1px solid var(--line)}
+.dish-line{display:flex;align-items:baseline;gap:12px}
+.dish-name{font:500 1.3125rem/1.25 var(--serif)}
+.dish-dots{flex:1;border-bottom:1px dotted rgba(239,232,218,.22);transform:translateY(-5px);min-width:16px}
+.dish-price{color:var(--text-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dish p{margin:4px 0 0;color:var(--text-3);font-size:.9375rem}
+.menu-note{margin:48px 0 0;color:var(--text-3);font-size:.9375rem;text-align:center}

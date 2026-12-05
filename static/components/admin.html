@@ -1,0 +1,58 @@
+<section data-view="admin" class="view view-page" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <div>
+        <span class="eyebrow">Administration</span>
+        <h1 style="font-size:clamp(2.5rem,5vw,3.75rem)">Tableau de service</h1>
+        <p class="lede">Les tables de la salle, les comptes clients et toutes les réservations.</p>
+      </div>
+    </div>
+
+    <div class="stats" id="admin-stats" aria-live="polite"></div>
+
+    <div class="subnav" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" data-admin-tab="tables" aria-selected="true">Tables<span class="count" data-count="tables"></span></button>
+      <button type="button" role="tab" data-admin-tab="reservations" aria-selected="false">Réservations<span class="count" data-count="reservations"></span></button>
+      <button type="button" role="tab" data-admin-tab="users" aria-selected="false">Comptes<span class="count" data-count="users"></span></button>
+    </div>
+
+    <div id="admin-tables">
+      <div class="toolbar">
+        <form id="add-table-form" class="inline-form">
+          <div class="field">
+            <label class="field-label" for="new-count">Nombre de tables</label>
+            <input class="input num" id="new-count" type="number" name="count" min="1" max="100" value="1" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="new-cap">Couverts par table</label>
+            <input class="input num" id="new-cap" type="number" name="capacity" min="1" max="30" value="4" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="new-kind">Statut</label>
+            <select class="input" id="new-kind" name="kind"><option value="standard">Standard</option><option value="vip">VIP</option></select>
+          </div>
+          <button class="btn" type="submit"><i data-icon="plus"></i>Ajouter les tables</button>
+        </form>
+      </div>
+      <div id="tables-admin-list" class="admin-tables"></div>
+    </div>
+
+    <div id="admin-reservations" hidden>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="Filtrer">
+          <button type="button" class="chip" data-res-filter="all" aria-pressed="true">Toutes</button>
+          <button type="button" class="chip" data-res-filter="confirmed" aria-pressed="false">Confirmées</button>
+          <button type="button" class="chip" data-res-filter="cancelled" aria-pressed="false">Annulées</button>
+        </div>
+        <label class="search"><span class="sr" hidden>Rechercher</span><i data-icon="search"></i>
+          <input class="input" id="res-search" type="search" placeholder="Email ou numéro de table" aria-label="Rechercher une réservation">
+        </label>
+      </div>
+      <ul class="alist" id="admin-res-list"></ul>
+    </div>
+
+    <div id="admin-users" hidden>
+      <ul class="alist" id="users-admin-list"></ul>
+    </div>
+  </div>
+</section>

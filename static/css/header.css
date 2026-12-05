@@ -1,0 +1,30 @@
+/* ---------- Header ---------- */
+.top{
+  position:fixed;inset:0 0 auto 0;z-index:40;
+  transition:background-color var(--d2) var(--ease),border-color var(--d2) var(--ease);
+  border-bottom:1px solid transparent;
+}
+.top.solid{background:rgba(10,42,46,.92);border-bottom-color:var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:500 1.625rem/1 var(--serif);letter-spacing:0}
+.brand-mark{width:28px;height:28px;color:var(--accent)}
+.nav{display:flex;align-items:center;gap:4px}
+.nav-link{
+  position:relative;background:none;border:0;padding:8px 14px;color:var(--text-2);
+  text-decoration:none;font-size:.9375rem;transition:color var(--d1) var(--ease);
+}
+.nav-link::after{
+  content:"";position:absolute;left:14px;right:14px;bottom:2px;height:1px;background:var(--accent);
+  transform:scaleX(0);transform-origin:left;transition:transform var(--d2) var(--ease);
+}
+.nav-link:hover{color:var(--text)}
+.nav-link:hover::after,.nav-link[aria-current="page"]::after{transform:scaleX(1)}
+.nav-link[aria-current="page"]{color:var(--text)}
+.nav-sep{width:1px;height:20px;background:var(--line-2);margin:0 10px}
+.nav .btn{margin-left:8px}
+.who-chip{display:inline-flex;align-items:center;gap:8px;color:var(--text-3);font-size:.875rem;padding:0 8px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;
+  background:var(--surface-3);color:var(--accent-2);font-size:.75rem;font-weight:500;flex:none;
+}
+.menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:var(--r-control);width:44px;height:44px;place-items:center;color:var(--text)}

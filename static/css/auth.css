@@ -1,0 +1,15 @@
+/* ---------- Auth ---------- */
+.auth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(40px,7vw,112px);align-items:center;min-height:calc(100dvh - 232px)}
+.auth-aside h1{font-size:clamp(2.5rem,5vw,4rem);max-width:12ch}
+.auth-aside .lede{margin-top:24px}
+.perks{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:16px;color:var(--text-2)}
+.perks li{display:flex;gap:12px;align-items:flex-start}
+.perks .ico{color:var(--accent);margin-top:3px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin-bottom:28px;position:relative}
+.tabs button{position:relative;z-index:1;background:none;border:0;min-height:40px;border-radius:6px;color:var(--text-3);font-size:.9375rem;transition:color var(--d2) var(--ease)}
+.tabs button[aria-selected="true"]{color:var(--text)}
+.tabs-ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:6px;background:var(--surface-3);border:1px solid var(--line-2);transition:transform var(--d2) var(--ease)}
+.tabs[data-mode="register"] .tabs-ind{transform:translateX(100%)}
+.form-error{display:flex;gap:10px;align-items:flex-start;color:var(--danger);font-size:.9375rem;margin:0}
+.form-error:empty{display:none}
+.form-error .ico{margin-top:3px}

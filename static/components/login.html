@@ -1,0 +1,41 @@
+<section data-view="connexion" class="view view-page" hidden>
+  <div class="wrap auth">
+    <div class="auth-aside">
+      <span class="eyebrow">Votre compte</span>
+      <h1 id="auth-title">Heureux de vous revoir</h1>
+      <p class="lede" id="auth-lede">Connectez-vous pour confirmer votre table et retrouver vos réservations.</p>
+      <ul class="perks">
+        <li><i data-icon="check"></i>Confirmation immédiate de votre table</li>
+        <li><i data-icon="check"></i>Vos réservations à venir au même endroit</li>
+        <li><i data-icon="check"></i>Annulation en un geste, à tout moment</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <div class="tabs" role="tablist" aria-label="Mode" data-mode="login">
+        <span class="tabs-ind" aria-hidden="true"></span>
+        <button type="button" role="tab" data-mode="login" aria-selected="true">Se connecter</button>
+        <button type="button" role="tab" data-mode="register" aria-selected="false">Créer un compte</button>
+      </div>
+      <form id="auth-form" class="form" novalidate>
+        <div class="field" data-register-only hidden>
+          <label class="field-label" for="a-name">Nom complet</label>
+          <input class="input" id="a-name" name="name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label class="field-label" for="a-email">Email</label>
+          <input class="input" id="a-email" type="email" name="email" required autocomplete="email" inputmode="email">
+        </div>
+        <div class="field">
+          <label class="field-label" for="a-pw">Mot de passe</label>
+          <div class="pw">
+            <input class="input" id="a-pw" type="password" name="password" required autocomplete="current-password">
+            <button type="button" class="pw-toggle" id="pw-toggle" aria-label="Afficher le mot de passe" aria-pressed="false"><i data-icon="eye"></i></button>
+          </div>
+        </div>
+        <p id="server-status" aria-live="polite" style="margin:0 0 12px;font-size:.875rem;color:var(--text-3)"></p>
+        <p id="auth-error" class="form-error" role="alert"></p>
+        <button class="btn block" type="submit" id="auth-submit">Se connecter</button>
+      </form>
+    </div>
+  </div>
+</section>
