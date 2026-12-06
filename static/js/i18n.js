@@ -230,6 +230,8 @@
     "Le serveur a rencontré une erreur. La base de données peut mettre quelques secondes à se réveiller, réessayez.": "The server ran into an error. The database can take a few seconds to wake up; please try again.",
     "Une erreur est survenue. Réessayez.": "Something went wrong. Please try again.",
     "Le serveur répond lentement. Réessayez dans quelques secondes.": "The server is slow to answer. Try again in a few seconds.",
+    "Le serveur ne répond pas pour le moment. Réessayez dans quelques secondes.": "The server is not answering right now. Try again in a few seconds.",
+    "La base de données n'est pas configurée sur le serveur (variable DATABASE_URL). Ouvrez /health pour le détail.": "The database is not configured on the server (DATABASE_URL variable). Open /health for details.",
     "Un compte existe déjà avec cet email.": "An account already exists with this email.",
     "Email ou mot de passe incorrect.": "Wrong email or password.",
     "Ce compte est suspendu.": "This account is suspended.",

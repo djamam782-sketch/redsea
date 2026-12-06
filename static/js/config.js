@@ -66,5 +66,8 @@ const ERROR_MESSAGES = {
   404: "Élément introuvable. Il a peut-être été supprimé.",
   405: "Ce serveur ne répond pas comme votre API. Ouvrez le site par http://127.0.0.1:8000/app/.",
   422: "Informations invalides. Vérifiez les champs et réessayez.",
-  500: "Le serveur a rencontré une erreur. La base de données peut mettre quelques secondes à se réveiller, réessayez."
+  500: "Le serveur a rencontré une erreur. La base de données peut mettre quelques secondes à se réveiller, réessayez.",
+  502: "Le serveur ne répond pas pour le moment. Réessayez dans quelques secondes.",
+  503: "La base de données n'est pas configurée sur le serveur (variable DATABASE_URL). Ouvrez /health pour le détail.",
+  504: "Le serveur répond lentement. Réessayez dans quelques secondes."
 };
