@@ -12,7 +12,7 @@ function timeSlots() {
   return out;
 }
 function fmtDay(dateISO) {
-  return cap1(new Date(dateISO + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }));
+  return cap1(new Date(dateISO + "T12:00").toLocaleDateString(LOCALE, { weekday: "long", day: "numeric", month: "long" }));
 }
 function splitDT(iso) {
   const d = new Date(iso);
@@ -20,9 +20,9 @@ function splitDT(iso) {
   return {
     d,
     day: d.getDate(),
-    month: d.toLocaleDateString("fr-FR", { month: "short" }).replace(".", ""),
-    weekday: cap1(d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })),
-    time: d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })
+    month: d.toLocaleDateString(LOCALE, { month: "short" }).replace(".", ""),
+    weekday: cap1(d.toLocaleDateString(LOCALE, { weekday: "long", day: "numeric", month: "long" })),
+    time: d.toLocaleTimeString(LOCALE, { hour: "2-digit", minute: "2-digit" })
   };
 }
 function initials(s) {

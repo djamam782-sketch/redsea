@@ -20,7 +20,7 @@ function renderStatic() {
           <div class="dish-line">
             <span class="dish-name">${esc(d.name)}</span>
             <span class="dish-dots" aria-hidden="true"></span>
-            <span class="dish-price">${esc(Number(d.price).toLocaleString("fr-FR"))} ${esc(CONFIG.currency)}</span>
+            <span class="dish-price">${esc(Number(d.price).toLocaleString(LOCALE))} ${esc(CONFIG.currency)}</span>
           </div>
           <p>${esc(d.desc)}</p>
         </div>`).join("")}

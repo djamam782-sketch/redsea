@@ -2,7 +2,7 @@
    Ouvrez le site par http://127.0.0.1:8000/app/ (serveur lancé) ou avec Live Server.
    Si une partie manque, ce fichier affiche un message clair au lieu d'une page vide. */
 (async function () {
-  const SCRIPTS = ["config.js", "helpers.js", "icons.js", "storage.js", "ui.js", "dates.js", "api.js", "router.js", "home.js", "booking.js", "my-reservations.js", "auth.js", "admin.js", "events.js", "background.js", "main.js"];
+  const SCRIPTS = ["config.js", "helpers.js", "icons.js", "storage.js", "ui.js", "dates.js", "api.js", "router.js", "home.js", "booking.js", "my-reservations.js", "auth.js", "admin.js", "events.js", "background.js", "chatbot.js", "main.js"];
 
   const showProblem = window.siteProblem;   // défini dans index.html
 

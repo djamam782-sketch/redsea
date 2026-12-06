@@ -21,7 +21,14 @@ const BACKEND_FR = {
   "A table with this number already exists": "Une table porte déjà ce numéro.",
   "Capacity must be at least 1": "Une table doit avoir au moins 1 couvert.",
   "You cannot change your own status": "Vous ne pouvez pas modifier votre propre compte.",
-  "Admins only": "Réservé aux administrateurs."
+  "Admins only": "Réservé aux administrateurs.",
+  "You cannot change your own role": "Vous ne pouvez pas modifier votre propre rôle.",
+  "Count must be between 1 and 100": "Le nombre de tables doit être compris entre 1 et 100.",
+  "User not found": "Compte introuvable.",
+  "Table not found": "Élément introuvable. Il a peut-être été supprimé.",
+  "Reservation not found": "Réservation introuvable.",
+  "This is not your reservation": "Cette réservation n'est pas la vôtre.",
+  "Invalid or expired token": "Session expirée, reconnectez-vous."
 };
 function frDetail(d) {
   if (typeof d !== "string") return null;
