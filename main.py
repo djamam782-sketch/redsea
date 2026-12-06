@@ -48,6 +48,24 @@ def home():
     return {"message": "Restaurant reservation API is running"}
 
 
+@app.get("/health")
+def health():
+    """Shows if the server is configured, without revealing any secret."""
+    from sqlalchemy import text
+    from database import DB_ERROR, engine
+    info = {"database_url_set": bool(os.getenv("DATABASE_URL")),
+            "secret_key_set": bool(os.getenv("SECRET_KEY")),
+            "database": "error: " + DB_ERROR if DB_ERROR else "unknown"}
+    if not DB_ERROR:
+        try:
+            with engine.connect() as conn:
+                conn.execute(text("SELECT 1"))
+            info["database"] = "ok"
+        except Exception as exc:
+            info["database"] = "cannot connect: " + type(exc).__name__
+    return info
+
+
 # The website: put index.html in a folder called "static" next to this file.
 STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 if os.path.isdir(STATIC_DIR):
